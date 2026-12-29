@@ -1,0 +1,200 @@
+/* Reset & Base Styles (Mobile-First) */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #FFF8F0;
+  color: #2F2A26;
+  line-height: 1.6;
+}
+
+h1, h2, h3 {
+  font-family: Georgia, serif;
+  color: #6B3E26;
+  line-height: 1.25;
+}
+
+h1 {
+  font-size: 2rem;
+  margin-bottom: 0.75rem;
+}
+
+h2 {
+  font-size: 1.4rem;
+  margin-bottom: 0.5rem;
+}
+
+p, ul, dl {
+  margin-bottom: 1rem;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 6px;
+}
+
+a {
+  color: #6B3E26;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #D88C5A;
+  text-decoration: underline;
+}
+
+/* Header & Navigation */
+header {
+  background-color: #6B3E26;
+  color: #FFF8F0;
+  padding: 1rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+header > a {
+  font-family: Georgia, serif;
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: #FFF8F0;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 0;
+}
+
+nav a {
+  color: #FFF8F0;
+  font-weight: 500;
+  padding: 0.25rem 0;
+}
+
+nav a:hover,
+nav a[aria-current="page"] {
+  color: #D88C5A;
+  border-bottom: 2px solid #D88C5A;
+  text-decoration: none;
+}
+
+/* Main Content */
+main {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+
+section {
+  margin-bottom: 2rem;
+}
+
+/* Product Cards (products.html) */
+article {
+  background-color: #FFFFFF;
+  border: 1px solid #D88C5A;
+  border-radius: 8px;
+  padding: 1.25rem;
+  margin-bottom: 1.25rem;
+}
+
+/* Figure */
+figure {
+  background-color: #FFFFFF;
+  border: 1px solid #D88C5A;
+  border-radius: 8px;
+  padding: 1rem;
+  display: inline-block;
+  max-width: 100%;
+}
+
+figcaption {
+  font-size: 0.9rem;
+  margin-top: 0.5rem;
+  color: #2F2A26;
+}
+
+/* Form (contact.html) */
+fieldset {
+  border: 1px solid #D88C5A;
+  border-radius: 6px;
+  padding: 1rem;
+  margin-bottom: 1.25rem;
+}
+
+legend {
+  font-weight: bold;
+  color: #6B3E26;
+  padding: 0 0.5rem;
+}
+
+label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+select,
+textarea {
+  width: 100%;
+  padding: 0.6rem;
+  border: 1px solid #D88C5A;
+  border-radius: 4px;
+  font-family: inherit;
+  font-size: 1rem;
+}
+
+button[type="submit"] {
+  background-color: #6B3E26;
+  color: #FFF8F0;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  font-weight: bold;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button[type="submit"]:hover {
+  background-color: #D88C5A;
+  color: #2F2A26;
+}
+
+/* Footer */
+footer {
+  background-color: #2F2A26;
+  color: #FFF8F0;
+  text-align: center;
+  padding: 1.25rem;
+  font-size: 0.9rem;
+  margin-top: 2rem;
+}
+
+footer a {
+  color: #D88C5A;
+}
+
+/* Desktop Layout */
+@media (min-width: 768px) {
+  header {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  main {
+    padding: 2.5rem 2rem;
+  }
+}
